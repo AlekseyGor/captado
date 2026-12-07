@@ -1,0 +1,44 @@
+# CAPTADO — Privacy
+
+Version 1.0 · applies from CAPTADO 1.0.0
+
+CAPTADO is made by Aleksei Gorianskii ("the author"). This text explains what happens to your data when you use CAPTADO.
+
+## The author receives nothing
+
+CAPTADO has no accounts, no analytics, no advertising and no crash reports. It sends nothing to the author.
+
+## What stays on your computer
+
+CAPTADO keeps on your computer only:
+
+- settings, including the interface language;
+- History: paths to the files you opened, positions, loops and recognition language for each file;
+- subtitles you imported or created, and the original subtitle files;
+- the folders last used in the open dialogs;
+- the record that you gave permission to send audio to a recognition service, and the version of the text you accepted;
+- your ElevenLabs API key, if you entered one. It is stored in Windows Credential Manager.
+
+You can clear History in CAPTADO. When you uninstall CAPTADO, you can choose to delete this data.
+
+## When CAPTADO connects to the internet
+
+CAPTADO connects to the internet only in two cases.
+
+**1. Checking for updates.** CAPTADO asks GitHub whether a new version exists, when it starts (at most once a day) or when you click "Check for updates". If you agree, it downloads the update from GitHub. GitHub receives the usual technical data of a web request, such as your IP address. See the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). You can turn the automatic check off in Settings.
+
+**2. Speech recognition, only when you start it.** CAPTADO sends the audio of the file to ElevenLabs with your own API key, so the data goes to your own ElevenLabs account. CAPTADO asks for your permission before the first sending. It sends the audio under a neutral name, not the real file name. Recipient: Eleven Labs Inc., USA, and its affiliates. Your data may be processed outside the EU. ElevenLabs processes it under its own terms and [Privacy Policy](https://elevenlabs.io/privacy-policy). You can revoke the permission in CAPTADO at any time.
+
+## Microsoft Edge WebView2
+
+CAPTADO shows its window with Microsoft Edge WebView2, a part of Windows. WebView2 follows the diagnostic data settings of your Windows.
+
+## Changes
+
+If this text changes, the new version comes with a new version of CAPTADO.
+
+## Contact
+
+Questions: [Issues](https://github.com/AlekseyGor/captado/issues) in the official CAPTADO repository.
+
+If translations differ, the English version prevails.

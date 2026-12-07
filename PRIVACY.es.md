@@ -1,0 +1,44 @@
+# CAPTADO — Privacidad
+
+Versión 1.0 · se aplica desde CAPTADO 1.0.0
+
+CAPTADO es obra de Aleksei Gorianskii («el autor»). Este texto explica qué pasa con tus datos cuando usas CAPTADO.
+
+## El autor no recibe nada
+
+CAPTADO no tiene cuentas, analítica, publicidad ni informes de errores. No envía nada al autor.
+
+## Qué se queda en tu equipo
+
+CAPTADO guarda en tu equipo solo:
+
+- la configuración, incluido el idioma de la interfaz;
+- el historial: rutas de los archivos que abriste, posiciones, bucles e idioma de reconocimiento de cada archivo;
+- los subtítulos que importaste o creaste, y los archivos de subtítulos originales;
+- las últimas carpetas usadas en los diálogos para abrir archivos;
+- el registro de que diste permiso para enviar audio a un servicio de reconocimiento, y la versión del texto que aceptaste;
+- tu clave de API de ElevenLabs, si la introdujiste. Se guarda en el Administrador de credenciales de Windows.
+
+Puedes borrar el historial en CAPTADO. Al desinstalar CAPTADO, puedes elegir eliminar estos datos.
+
+## Cuándo se conecta CAPTADO a internet
+
+CAPTADO se conecta a internet solo en dos casos.
+
+**1. Buscar actualizaciones.** CAPTADO pregunta a GitHub si hay una versión nueva al iniciarse (como máximo una vez al día) o cuando haces clic en «Buscar actualizaciones». Si aceptas, descarga la actualización de GitHub. GitHub recibe los datos técnicos habituales de una solicitud web, como tu dirección IP. Consulta la [Declaración de privacidad de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Puedes desactivar la búsqueda automática en Configuración.
+
+**2. Reconocimiento de voz, solo cuando lo inicias.** CAPTADO envía el audio del archivo a ElevenLabs con tu propia clave de API, así que los datos van a tu propia cuenta de ElevenLabs. CAPTADO te pide permiso antes del primer envío. Envía el audio con un nombre neutro, no con el nombre real del archivo. Destinatario: Eleven Labs Inc., EE. UU., y sus empresas afiliadas. Tus datos pueden tratarse fuera de la UE. ElevenLabs los trata según sus propias condiciones y su [Política de privacidad](https://elevenlabs.io/privacy-policy). Puedes retirar el permiso en CAPTADO en cualquier momento.
+
+## Microsoft Edge WebView2
+
+CAPTADO muestra su ventana con Microsoft Edge WebView2, que forma parte de Windows. WebView2 sigue la configuración de datos de diagnóstico de tu Windows.
+
+## Cambios
+
+Si este texto cambia, la versión nueva llega con una versión nueva de CAPTADO.
+
+## Contacto
+
+Preguntas: [Issues](https://github.com/AlekseyGor/captado/issues) en el repositorio oficial de CAPTADO.
+
+Si las traducciones no coinciden, prevalece la versión en inglés.
