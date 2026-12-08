@@ -140,7 +140,7 @@ Rust crates (310):
   brotli-decompressor           6.4.1             BSD-3-Clause/MIT                     [36]
   bs58                          0.5.1             MIT/Apache-2.0                       [39] [49]
   bytemuck                      1.25.2            Zlib OR Apache-2.0 OR MIT            [50] [51] [52]
-  byteorder                     1.5.0             Unlicense OR MIT                     [33] [34] [35]
+  byteorder                     1.5.1             Unlicense OR MIT                     [33] [34] [35]
   bytes                         1.12.2            MIT                                  [53]
   camino                        1.2.6             MIT OR Apache-2.0                    [39] [32]
   cargo_metadata                0.23.1            MIT                                  [32]
@@ -1688,7 +1688,7 @@ DEALINGS IN THE SOFTWARE.
 ====================================================================================================
 
 [33] COPYING
-Used by: aho-corasick 1.1.5, byteorder 1.5.0, jiff 0.2.46, jiff 1.0.3, jiff-core 0.1.8, jiff-core 1.0.2, jiff-tzdb 0.1.10, jiff-tzdb 1.0.0, jiff-tzdb-platform 0.1.3, jiff-tzdb-platform 1.0.0, memchr 2.8.3, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11
+Used by: aho-corasick 1.1.5, byteorder 1.5.1, jiff 0.2.46, jiff 1.0.3, jiff-core 0.1.8, jiff-core 1.0.2, jiff-tzdb 0.1.10, jiff-tzdb 1.0.0, jiff-tzdb-platform 0.1.3, jiff-tzdb-platform 1.0.0, memchr 2.8.3, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11
 ----------------------------------------------------------------------------------------------------
 This project is dual-licensed under the Unlicense and MIT licenses.
 
@@ -1697,7 +1697,7 @@ You may use this code under the terms of either license.
 ====================================================================================================
 
 [34] LICENSE-MIT
-Used by: aho-corasick 1.1.5, byteorder 1.5.0, jiff 0.2.46, jiff 1.0.3, jiff-core 0.1.8, jiff-core 1.0.2, jiff-tzdb 0.1.10, jiff-tzdb 1.0.0, jiff-tzdb-platform 0.1.3, jiff-tzdb-platform 1.0.0, memchr 2.8.3, walkdir 2.5.1
+Used by: aho-corasick 1.1.5, byteorder 1.5.1, jiff 0.2.46, jiff 1.0.3, jiff-core 0.1.8, jiff-core 1.0.2, jiff-tzdb 0.1.10, jiff-tzdb 1.0.0, jiff-tzdb-platform 0.1.3, jiff-tzdb-platform 1.0.0, memchr 2.8.3, walkdir 2.5.1
 ----------------------------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -1724,7 +1724,7 @@ THE SOFTWARE.
 ====================================================================================================
 
 [35] UNLICENSE
-Used by: aho-corasick 1.1.5, byteorder 1.5.0, jiff 0.2.46, jiff 1.0.3, jiff-core 0.1.8, jiff-core 1.0.2, jiff-tzdb 0.1.10, jiff-tzdb 1.0.0, jiff-tzdb-platform 0.1.3, jiff-tzdb-platform 1.0.0, memchr 2.8.3, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11
+Used by: aho-corasick 1.1.5, byteorder 1.5.1, jiff 0.2.46, jiff 1.0.3, jiff-core 0.1.8, jiff-core 1.0.2, jiff-tzdb 0.1.10, jiff-tzdb 1.0.0, jiff-tzdb-platform 0.1.3, jiff-tzdb-platform 1.0.0, memchr 2.8.3, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11
 ----------------------------------------------------------------------------------------------------
 This is free and unencumbered software released into the public domain.
 
