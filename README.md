@@ -55,4 +55,6 @@ Report problems and ideas in [Issues](https://github.com/AlekseyGor/captado/issu
 
 CAPTADO is free to use under the [End User License Agreement](EULA.md). The source code is not published. Third-party components and their licenses: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
+CAPTADO uses FFmpeg (LGPL 2.1). Its source code and build options are attached to every [release](https://github.com/AlekseyGor/captado/releases).
+
 © Aleksei Gorianskii

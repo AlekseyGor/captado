@@ -55,4 +55,6 @@ Comunica problemas e ideas en [Issues](https://github.com/AlekseyGor/captado/iss
 
 Puedes usar CAPTADO gratis según el [Acuerdo de licencia](EULA.es.md). El código fuente no se publica. Componentes de terceros y sus licencias: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
+CAPTADO usa FFmpeg (LGPL 2.1). Su código fuente y las opciones de compilación se adjuntan a cada [versión publicada](https://github.com/AlekseyGor/captado/releases).
+
 © Aleksei Gorianskii

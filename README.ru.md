@@ -55,4 +55,6 @@ CAPTADO ничего не отправляет автору. Подробно: [
 
 CAPTADO можно использовать бесплатно по [лицензионному соглашению](EULA.ru.md). Исходный код не публикуется. Сторонние компоненты и их лицензии: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
+CAPTADO использует FFmpeg (LGPL 2.1). Его исходный код и параметры сборки приложены к каждому [выпуску](https://github.com/AlekseyGor/captado/releases).
+
 © Aleksei Gorianskii
