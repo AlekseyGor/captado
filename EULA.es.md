@@ -1,6 +1,6 @@
 # CAPTADO — Acuerdo de licencia de usuario final
 
-Versión 2.0 · se aplica desde CAPTADO 1.5.0
+Versión 2.1 · se aplica desde CAPTADO 1.9.0
 
 Este acuerdo es entre tú y Aleksei Gorianskii («el autor»). Al instalar o usar CAPTADO, lo aceptas. Si no lo aceptas, no instales ni uses CAPTADO.
 
@@ -15,7 +15,7 @@ El autor te concede una licencia gratuita, no exclusiva e intransferible para in
 - Modificar, descompilar o desensamblar CAPTADO, salvo cuando la ley lo permita con independencia de este acuerdo.
 - Quitar o cambiar los avisos de derechos de autor y de licencia.
 
-Esto no se aplica a las bibliotecas FFmpeg que se incluyen con CAPTADO (los archivos DLL avformat, avcodec, avutil y swresample). Se distribuyen con la Licencia Pública General Reducida de GNU (GNU Lesser General Public License), versión 2.1 o posterior. Puedes modificar y sustituir estas bibliotecas, y puedes aplicar ingeniería inversa a CAPTADO en la medida necesaria para depurar esas modificaciones.
+Esto no se aplica a las bibliotecas FFmpeg que se incluyen con CAPTADO (los archivos de biblioteca avformat, avcodec, avutil y swresample). Se distribuyen con la Licencia Pública General Reducida de GNU (GNU Lesser General Public License), versión 2.1 o posterior. Puedes modificar y sustituir estas bibliotecas, y puedes aplicar ingeniería inversa a CAPTADO en la medida necesaria para depurar esas modificaciones.
 
 ## 3. Componentes de terceros
 

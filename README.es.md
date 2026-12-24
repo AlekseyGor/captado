@@ -2,7 +2,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Español](README.es.md)
 
-CAPTADO es un reproductor gratuito para Windows para practicar la comprensión auditiva cuando aprendes un idioma.
+CAPTADO es un reproductor gratuito para Windows y macOS para practicar la comprensión auditiva cuando aprendes un idioma.
 
 - Repite cualquier frase en bucle, con una pausa entre repeticiones.
 - Ralentiza el audio sin cambiar el tono.
@@ -11,12 +11,13 @@ CAPTADO es un reproductor gratuito para Windows para practicar la comprensión a
 - Abre tus propios subtítulos SRT o VTT, o crea subtítulos con reconocimiento de voz (ElevenLabs, con tu propia clave de API).
 - Interfaz en inglés, ruso y español.
 
-## ⚠️ El instalador no tiene firma digital
+## ⚠️ CAPTADO no tiene firma digital
 
-El instalador de CAPTADO **no está firmado** con un certificado de firma de código. Por eso:
+CAPTADO **no está firmado** con un certificado de Microsoft o Apple. Por eso:
 
 - **Windows SmartScreen** puede mostrar «Windows protegió tu PC». Haz clic en **Más información** → **Ejecutar de todas formas**.
 - Si **Control inteligente de aplicaciones** (Smart App Control) está activado en Windows 11, Windows no permitirá ejecutar CAPTADO. Puedes esperar una versión firmada o desactivar Control inteligente de aplicaciones en Seguridad de Windows. Desactivarlo reduce la protección de tu equipo; la decisión es tuya.
+- **macOS** no abre CAPTADO la primera vez. Consulta «Instalación en un Mac».
 
 **Descarga CAPTADO solo desde la página [Releases](https://github.com/AlekseyGor/captado/releases) de este repositorio.** Las copias de otros sitios web pueden estar modificadas. Esta página es la única garantía de que tienes la versión auténtica.
 
@@ -26,18 +27,32 @@ Comprueba el archivo después de descargarlo. Ejecuta esto en PowerShell, en la 
 Get-FileHash .\Captado_<versión>_x64-setup.exe -Algorithm SHA256
 ```
 
+En Terminal:
+
+```
+shasum -a 256 Captado_<versión>_macos.dmg
+```
+
 Después de instalarlo, CAPTADO se actualiza solo e instala únicamente actualizaciones firmadas con la clave del autor.
 
 ## Requisitos
 
 - Windows 11, 64 bits. Puede funcionar en Windows 10, pero no está probado.
 - Microsoft Edge WebView2 (incluido en Windows 11; el instalador lo descarga si falta).
+- macOS 26 o posterior, Apple Silicon o Intel.
 
 ## Instalación
 
 1. Descarga `Captado_<versión>_x64-setup.exe` desde [Releases](https://github.com/AlekseyGor/captado/releases/latest).
 2. Comprueba el SHA-256 (ver arriba).
 3. Ejecuta el instalador.
+
+## Instalación en un Mac
+
+1. Abre `Captado_<versión>_macos.dmg` y arrastra CAPTADO a Aplicaciones.
+2. Abre CAPTADO y cierra el aviso.
+3. **Ajustes del Sistema** → **Privacidad y seguridad** → **Abrir igualmente** (en el plazo de una hora) e introduce la contraseña del Mac.
+4. Solo hace falta una vez; las actualizaciones se instalan solas.
 
 ## Actualizaciones
 

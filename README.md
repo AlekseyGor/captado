@@ -2,7 +2,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Español](README.es.md)
 
-CAPTADO is a free Windows player for listening practice when you learn a language.
+CAPTADO is a free player for Windows and macOS for listening practice when you learn a language.
 
 - Repeat any phrase in a loop, with a pause between repeats.
 - Slow the audio down without changing the pitch.
@@ -11,12 +11,13 @@ CAPTADO is a free Windows player for listening practice when you learn a languag
 - Open your own SRT or VTT subtitles, or create subtitles with speech recognition (ElevenLabs, with your own API key).
 - Interface in English, Russian and Spanish.
 
-## ⚠️ The installer has no digital signature
+## ⚠️ CAPTADO has no digital signature
 
-The CAPTADO installer is **not signed** with a code signing certificate. Because of that:
+CAPTADO is **not signed** with a certificate of Microsoft or Apple. Because of that:
 
 - **Windows SmartScreen** may show "Windows protected your PC". Click **More info** → **Run anyway**.
 - If **Smart App Control** is turned on in Windows 11, Windows will not let CAPTADO run. You can wait for a signed version or turn Smart App Control off in Windows Security. Turning it off lowers the protection of your computer; the decision is yours.
+- **macOS** does not open CAPTADO at the first start. See “Install on a Mac”.
 
 **Download CAPTADO only from the [Releases](https://github.com/AlekseyGor/captado/releases) page of this repository.** Copies from other websites may have been modified. This page is the only guarantee that you have the genuine version.
 
@@ -26,18 +27,32 @@ Check the file after downloading. Run this in PowerShell in the folder with the 
 Get-FileHash .\Captado_<version>_x64-setup.exe -Algorithm SHA256
 ```
 
+In Terminal:
+
+```
+shasum -a 256 Captado_<version>_macos.dmg
+```
+
 After installation, CAPTADO updates itself and installs only updates signed with the author's key.
 
 ## Requirements
 
 - Windows 11, 64-bit. Windows 10 may work but is not tested.
 - Microsoft Edge WebView2 (part of Windows 11; the installer downloads it if it is missing).
+- macOS 26 or newer, Apple Silicon or Intel.
 
 ## Install
 
 1. Download `Captado_<version>_x64-setup.exe` from [Releases](https://github.com/AlekseyGor/captado/releases/latest).
 2. Check the SHA-256 (see above).
 3. Run the installer.
+
+## Install on a Mac
+
+1. Open `Captado_<version>_macos.dmg` and drag CAPTADO to Applications.
+2. Start CAPTADO and close the warning.
+3. **System Settings** → **Privacy & Security** → **Open Anyway** (within an hour), then enter the password of your Mac.
+4. Do this only once; updates install by themselves.
 
 ## Updates
 

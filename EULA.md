@@ -1,6 +1,6 @@
 # CAPTADO — End User License Agreement
 
-Version 2.0 · applies from CAPTADO 1.5.0
+Version 2.1 · applies from CAPTADO 1.9.0
 
 This agreement is between you and Aleksei Gorianskii ("the author"). By installing or using CAPTADO you accept it. If you do not accept it, do not install or use CAPTADO.
 
@@ -15,7 +15,7 @@ The author grants you a free, non-exclusive, non-transferable license to install
 - Modify, decompile or disassemble CAPTADO, except where the law allows it regardless of this agreement.
 - Remove or change the copyright and license notices.
 
-This does not apply to the FFmpeg libraries shipped with CAPTADO (the avformat, avcodec, avutil and swresample DLL files). They are licensed under the GNU Lesser General Public License, version 2.1 or later. You may modify and replace these libraries, and you may reverse engineer CAPTADO to the extent needed to debug such modifications.
+This does not apply to the FFmpeg libraries shipped with CAPTADO (the avformat, avcodec, avutil and swresample library files). They are licensed under the GNU Lesser General Public License, version 2.1 or later. You may modify and replace these libraries, and you may reverse engineer CAPTADO to the extent needed to debug such modifications.
 
 ## 3. Third-party components
 

@@ -1,6 +1,6 @@
 # CAPTADO — Privacidad
 
-Versión 3.0 · se aplica desde CAPTADO 1.7.1
+Versión 3.1 · se aplica desde CAPTADO 1.9.0
 
 CAPTADO es obra de Aleksei Gorianskii («el autor»). Este texto explica qué pasa con tus datos cuando usas CAPTADO.
 
@@ -22,9 +22,11 @@ CAPTADO guarda en tu equipo solo:
 - la caché de la forma de onda (la forma del sonido de los archivos que abriste);
 - la caché del texto de los subtítulos de los archivos de vídeo que abriste;
 - el tamaño y la posición de la ventana;
-- tu clave de API de ElevenLabs, si la introdujiste. Se guarda en el Administrador de credenciales de Windows.
+- tu clave de API de ElevenLabs, si la introdujiste. Se guarda en el Administrador de credenciales de Windows o en el Llavero de macOS.
 
-Puedes borrar el historial en CAPTADO. Al desinstalar CAPTADO, puedes elegir eliminar estos datos. Tu clave de API de ElevenLabs permanece en el Administrador de credenciales de Windows: elimínala en CAPTADO (Configuración → Reconocimiento de voz) antes de desinstalar, o en el propio Administrador de credenciales.
+Puedes borrar el historial en CAPTADO. Al desinstalar CAPTADO en Windows, puedes elegir eliminar estos datos. Tu clave de API de ElevenLabs permanece en el Administrador de credenciales de Windows: elimínala en CAPTADO (Configuración → Reconocimiento de voz) antes de desinstalar, o en el propio Administrador de credenciales.
+
+En un Mac, CAPTADO se elimina moviéndolo a la Papelera. Sus datos se conservan. Para eliminarlos, borra las carpetas `com.agorianskii.captado` en `~/Library/Application Support`, `~/Library/WebKit`, `~/Library/Caches` y `~/Library/Logs`. Antes, elimina tu clave de API de ElevenLabs en CAPTADO o en la app Acceso a Llaveros.
 
 ## Cuándo se conecta CAPTADO a internet
 
@@ -34,9 +36,9 @@ CAPTADO se conecta a internet solo en dos casos.
 
 **2. Reconocimiento de voz, solo cuando lo usas.** Cuando guardas tu clave de API o abres el reconocimiento de voz, CAPTADO pregunta a ElevenLabs si la clave funciona y cuántos créditos quedan. Cuando activas el reconocimiento para un archivo, CAPTADO envía el audio de ese archivo a ElevenLabs con tu propia clave de API, entero o por partes a medida que suena, también después de volver a abrir el archivo, hasta que detengas el reconocimiento o se haya reconocido todo el archivo. Los datos van a tu propia cuenta de ElevenLabs. CAPTADO te pide permiso antes del primer envío. Envía el audio con un nombre neutro, no con el nombre real del archivo. Destinatario: Eleven Labs Inc., EE. UU., y sus empresas afiliadas. Tus datos pueden tratarse fuera de la UE. ElevenLabs los trata según sus propias condiciones y su [Política de privacidad](https://elevenlabs.io/privacy-policy). Puedes retirar el permiso en CAPTADO en cualquier momento.
 
-## Microsoft Edge WebView2
+## La ventana de CAPTADO
 
-CAPTADO muestra su ventana con Microsoft Edge WebView2, que forma parte de Windows. WebView2 sigue la configuración de datos de diagnóstico de tu Windows.
+En Windows, CAPTADO muestra su ventana con Microsoft Edge WebView2, una parte de Windows. WebView2 sigue la configuración de datos de diagnóstico de tu Windows. En macOS usa WebKit, una parte de macOS.
 
 ## Cambios
 
