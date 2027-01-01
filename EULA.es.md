@@ -1,6 +1,6 @@
 # CAPTADO — Acuerdo de licencia de usuario final
 
-Versión 2.1 · se aplica desde CAPTADO 1.9.0
+Versión 3.0 · se aplica desde CAPTADO 1.10.0
 
 Este acuerdo es entre tú y Aleksei Gorianskii («el autor»). Al instalar o usar CAPTADO, lo aceptas. Si no lo aceptas, no instales ni uses CAPTADO.
 
@@ -27,7 +27,7 @@ CAPTADO usa código de FFmpeg (https://ffmpeg.org) con licencia LGPLv2.1. El có
 
 Los archivos que abres y los subtítulos que creas son tuyos. Solo tú eres responsable de tener derecho a usarlos y a enviarlos a un servicio de reconocimiento de voz.
 
-El reconocimiento de voz funciona a través de ElevenLabs con tu propia cuenta y clave de API. Tu uso de ElevenLabs se rige por sus condiciones; los costes son tuyos. El autor no es responsable de ElevenLabs ni de otros servicios de terceros.
+El reconocimiento de voz funciona en tu equipo o, si lo eliges, a través de ElevenLabs con tu propia cuenta y clave de API. La traducción funciona en tu equipo. Tu uso de ElevenLabs se rige por sus condiciones; los costes son tuyos. Los modelos de reconocimiento y traducción son de otros autores y tienen sus propias licencias; tú los descargas de sitios web de terceros. El texto reconocido y traducido puede contener errores. El autor no es responsable de ElevenLabs ni de otros servicios de terceros.
 
 ## 5. Actualizaciones
 

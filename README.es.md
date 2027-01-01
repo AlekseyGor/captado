@@ -8,7 +8,8 @@ CAPTADO es un reproductor gratuito para Windows y macOS para practicar la compre
 - Ralentiza el audio sin cambiar el tono.
 - Controla todo con el teclado.
 - Sigue los subtítulos en un panel que resalta la frase o la palabra actual.
-- Abre tus propios subtítulos SRT o VTT, o crea subtítulos con reconocimiento de voz (ElevenLabs, con tu propia clave de API).
+- Abre tus propios subtítulos SRT o VTT, o crea subtítulos con reconocimiento de voz: gratis y sin internet en tu equipo, o a través de ElevenLabs con tu propia clave de API.
+- Traduce una palabra o una frase de los subtítulos al inglés, ruso o español, gratis y sin internet.
 - Interfaz en inglés, ruso y español.
 
 ## ⚠️ CAPTADO no tiene firma digital
@@ -39,7 +40,8 @@ Después de instalarlo, CAPTADO se actualiza solo e instala únicamente actualiz
 
 - Windows 11, 64 bits. Puede funcionar en Windows 10, pero no está probado.
 - Microsoft Edge WebView2 (incluido en Windows 11; el instalador lo descarga si falta).
-- macOS 26 o posterior, Apple Silicon o Intel.
+- macOS 26 o posterior, Apple Silicon o Intel. El reconocimiento de voz y la traducción en el equipo no se han probado en un Mac real con Intel.
+- Para el reconocimiento de voz y la traducción en el equipo: bastan 8 GB de memoria y hace falta espacio en disco para los modelos que descargas en CAPTADO: Parakeet Ultra (reconocimiento de voz), unos 470 MB, 640 MB descomprimido; Gemma (traducción, más preciso), unos 2,8 GB; Hy-MT3 (traducción, más pequeño), unos 1,3 GB. Los modelos no forman parte del instalador.
 
 ## Instalación
 

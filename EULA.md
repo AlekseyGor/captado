@@ -1,6 +1,6 @@
 # CAPTADO — End User License Agreement
 
-Version 2.1 · applies from CAPTADO 1.9.0
+Version 3.0 · applies from CAPTADO 1.10.0
 
 This agreement is between you and Aleksei Gorianskii ("the author"). By installing or using CAPTADO you accept it. If you do not accept it, do not install or use CAPTADO.
 
@@ -27,7 +27,7 @@ CAPTADO uses code of FFmpeg (https://ffmpeg.org) licensed under the LGPLv2.1. Th
 
 The files you open and the subtitles you create are yours. You alone are responsible for having the right to use them, and for sending them to a speech recognition service.
 
-Speech recognition works through ElevenLabs with your own account and API key. Your use of ElevenLabs is governed by its terms; any costs are yours. The author is not responsible for ElevenLabs or other third-party services.
+Speech recognition works on your computer or, if you choose it, through ElevenLabs with your own account and API key. Translation works on your computer. Your use of ElevenLabs is governed by its terms; any costs are yours. The recognition and translation models are made by other authors and have their own licenses; you download them from third-party websites. Recognized and translated text may contain errors. The author is not responsible for ElevenLabs or other third-party services.
 
 ## 5. Updates
 
